@@ -9,3 +9,4 @@ _**Lenin Toledo**_
 * **git push** =envía los archivos a la nube(va ha pedir el usuario y contraseña de Github).
 * **git status** =indica el estado del repositorio, es decir, cuales están siendo modificados.
 * **git pull[actualizar cambios que está en el servidor]**
+<img src="https://i2.wp.com/www.sinmapa.net/wp-content/uploads/2015/09/LojaCityGates.jpg" width="700">
