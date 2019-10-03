@@ -1,4 +1,5 @@
 # Conociendo uso de Git
+![Loja](https://i2.wp.com/www.sinmapa.net/wp-content/uploads/2015/09/LojaCityGates.jpg?resize=1024%2C768&ssl=1)
 ### Nombre:
 _**Lenin Toledo**_
 ## Listado de comandos principales de GIT
@@ -8,4 +9,3 @@ _**Lenin Toledo**_
 * **git push** =envía los archivos a la nube(va ha pedir el usuario y contraseña de Github).
 * **git status** =indica el estado del repositorio, es decir, cuales están siendo modificados.
 * **git pull[actualizar cambios que está en el servidor]**
-![Loja](https://i2.wp.com/www.sinmapa.net/wp-content/uploads/2015/09/LojaCityGates.jpg?resize=1024%2C768&ssl=1)
